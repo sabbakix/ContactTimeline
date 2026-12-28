@@ -1,0 +1,6 @@
+{
+  "name": "contact-timeline",
+  "private": true,
+  "scripts": { "test": "node --test" },
+  "devDependencies": { "fake-indexeddb": "^6.2.9" }
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Contact Timeline</title>
+<link rel="stylesheet" href="view.css">
+<script src="lib.js" defer></script>
+<script src="i18n.js" defer></script>
+<script src="reader.js" defer></script>
+<script src="view.js" defer></script>
+</head>
+<body>
+<header id="status" role="status">
+  <div class="line"><strong id="status-title" data-t="starting"></strong><span id="status-detail"></span></div>
+  <progress id="bar" max="100" value="0"></progress>
+  <div id="status-note"></div>
+</header>
+<main>
+  <section id="left" data-t-label="contacts">
+    <div class="tools">
+      <input id="search" type="search" data-t-hint="searchContact" data-t-label="searchContact">
+      <span id="count"></span>
+    </div>
+    <div class="tools"><select id="account" data-t-label="account"><option value="" data-t="allAccounts"></option></select></div>
+    <div id="list" role="listbox" tabindex="0" data-t-label="contactList"><div id="spacer"><div id="rows"></div></div></div>
+  </section>
+  <section id="detail" data-t-label="contact"></section>
+  <div id="split" hidden></div>
+  <section id="reader" data-t-label="email" hidden></section>
+</main>
+</body>
+</html>

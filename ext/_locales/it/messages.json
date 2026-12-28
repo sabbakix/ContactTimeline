@@ -1,0 +1,248 @@
+{
+  "locale": {
+    "message": "it-IT"
+  },
+  "description": {
+    "message": "Tutta la corrispondenza con ogni contatto, in ordine cronologico. Lavora solo in locale e in sola lettura."
+  },
+  "menuOpen": {
+    "message": "Apri in Contact Timeline"
+  },
+  "starting": {
+    "message": "Avvio…"
+  },
+  "waitingFolders": {
+    "message": "in attesa delle cartelle di Thunderbird"
+  },
+  "indexing": {
+    "message": "Indicizzazione in corso: $1%"
+  },
+  "indexed": {
+    "message": "$1 di $2 email"
+  },
+  "timeUnknown": {
+    "message": "calcolo del tempo rimanente…"
+  },
+  "timeLeft": {
+    "message": "tempo rimanente: $1"
+  },
+  "updating": {
+    "message": "Aggiornamento dell'indice…"
+  },
+  "incomplete": {
+    "message": "Indice incompleto"
+  },
+  "upToDate": {
+    "message": "Indice aggiornato"
+  },
+  "emails_one": {
+    "message": "$1 email"
+  },
+  "emails_other": {
+    "message": "$1 email"
+  },
+  "noteIndexing": {
+    "message": "Se non vedi un contatto o un'email, potrebbe non essere ancora stata indicizzata."
+  },
+  "noteMissing": {
+    "message": "Thunderbird non ha ancora scaricato tutto (email: $1, cartelle: $2). Il resto verrà aggiunto quando sarà disponibile."
+  },
+  "noteUnreadable_one": {
+    "message": "Thunderbird non ha ancora preparato una cartella: aprila una volta e verrà letta ($2)."
+  },
+  "noteUnreadable_other": {
+    "message": "Thunderbird non ha ancora preparato $1 cartelle: aprile una volta e verranno lette ($2)."
+  },
+  "noteFailed_one": {
+    "message": "Una cartella non è stata letta per un errore: verrà riprovata."
+  },
+  "noteFailed_other": {
+    "message": "$1 cartelle non sono state lette per un errore: verranno riprovate."
+  },
+  "indexError": {
+    "message": "Impossibile aprire l'indice: $1"
+  },
+  "underMinute": {
+    "message": "meno di un minuto"
+  },
+  "aboutMinutes_one": {
+    "message": "circa 1 minuto"
+  },
+  "aboutMinutes_other": {
+    "message": "circa $1 minuti"
+  },
+  "aboutHours_one": {
+    "message": "circa 1 ora"
+  },
+  "aboutHours_other": {
+    "message": "circa $1 ore"
+  },
+  "hoursAndMinutes": {
+    "message": "$1 e $2 minuti"
+  },
+  "contacts": {
+    "message": "Contatti"
+  },
+  "contactList": {
+    "message": "Elenco dei contatti"
+  },
+  "contact": {
+    "message": "Contatto"
+  },
+  "searchContact": {
+    "message": "Cerca un contatto"
+  },
+  "contacts_one": {
+    "message": "$1 contatto"
+  },
+  "contacts_other": {
+    "message": "$1 contatti"
+  },
+  "account": {
+    "message": "Account"
+  },
+  "allAccounts": {
+    "message": "Tutti gli account"
+  },
+  "loading": {
+    "message": "Caricamento…"
+  },
+  "moreAddresses_one": {
+    "message": "+ $1 altro"
+  },
+  "moreAddresses_other": {
+    "message": "+ $1 altri"
+  },
+  "received_one": {
+    "message": "$1 ricevuta"
+  },
+  "received_other": {
+    "message": "$1 ricevute"
+  },
+  "sent_one": {
+    "message": "$1 inviata"
+  },
+  "sent_other": {
+    "message": "$1 inviate"
+  },
+  "selectContact": {
+    "message": "Seleziona un contatto dall'elenco."
+  },
+  "manage": {
+    "message": "Gestisci contatto"
+  },
+  "resetGroup": {
+    "message": "Torna al raggruppamento automatico"
+  },
+  "noHistory": {
+    "message": "Lo storico di $1 non è disponibile: l'email è in una cartella esclusa, come spam o cestino, oppure non è ancora stata indicizzata."
+  },
+  "thisContact": {
+    "message": "questo contatto"
+  },
+  "history": {
+    "message": "Email scambiate"
+  },
+  "date": {
+    "message": "Data"
+  },
+  "subject": {
+    "message": "Oggetto"
+  },
+  "address": {
+    "message": "Indirizzo"
+  },
+  "newestFirst": {
+    "message": "Dalla più recente. Clicca per invertire."
+  },
+  "oldestFirst": {
+    "message": "Dalla meno recente. Clicca per invertire."
+  },
+  "historyHint": {
+    "message": "Clicca su una riga per leggere l'email, poi usa le frecce ↑ e ↓."
+  },
+  "dirSent": {
+    "message": "Inviata"
+  },
+  "dirReceived": {
+    "message": "Ricevuta"
+  },
+  "noSubject": {
+    "message": "(nessun oggetto)"
+  },
+  "save": {
+    "message": "Salva"
+  },
+  "cancel": {
+    "message": "Annulla"
+  },
+  "add": {
+    "message": "Aggiungi"
+  },
+  "together": {
+    "message": "insieme"
+  },
+  "apart": {
+    "message": "contatto separato"
+  },
+  "noAddress": {
+    "message": "Nessun indirizzo trovato."
+  },
+  "manageHelp": {
+    "message": "Gli indirizzi selezionati formano un solo contatto. Quelli deselezionati diventano contatti separati. Puoi cambiare idea quando vuoi."
+  },
+  "contactName": {
+    "message": "Nome del contatto"
+  },
+  "automatic": {
+    "message": "Automatico"
+  },
+  "addresses": {
+    "message": "Indirizzi"
+  },
+  "linkAddress": {
+    "message": "Collega un altro indirizzo"
+  },
+  "searchAddress": {
+    "message": "Cerca per nome o indirizzo"
+  },
+  "email": {
+    "message": "Email"
+  },
+  "emailText": {
+    "message": "Testo dell'email"
+  },
+  "close": {
+    "message": "Chiudi (Esc)"
+  },
+  "closeEmail": {
+    "message": "Chiudi l'email"
+  },
+  "notFound": {
+    "message": "L'email non si trova più dov'era: forse è stata appena spostata o cancellata. Riprova tra poco."
+  },
+  "notReadable": {
+    "message": "Non è stato possibile leggere l'email. Se non è ancora stata scaricata, controlla la connessione e riprova."
+  },
+  "openTab": {
+    "message": "Apri in una scheda"
+  },
+  "from": {
+    "message": "Da"
+  },
+  "to": {
+    "message": "A"
+  },
+  "cc": {
+    "message": "Cc"
+  },
+  "attachments": {
+    "message": "Allegati"
+  },
+  "remoteImages": {
+    "message": "Le immagini su Internet non vengono caricate. Per vederle apri l'email in una scheda."
+  },
+  "noText": {
+    "message": "Questa email non ha un testo da mostrare qui."
+  }
+}

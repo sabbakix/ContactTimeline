@@ -1,0 +1,248 @@
+{
+  "locale": {
+    "message": "en-US"
+  },
+  "description": {
+    "message": "Every email exchanged with each contact, in chronological order. Works only on this computer and never changes your mail."
+  },
+  "menuOpen": {
+    "message": "Open in Contact Timeline"
+  },
+  "starting": {
+    "message": "Starting…"
+  },
+  "waitingFolders": {
+    "message": "waiting for Thunderbird's folders"
+  },
+  "indexing": {
+    "message": "Indexing: $1%"
+  },
+  "indexed": {
+    "message": "$1 of $2 emails"
+  },
+  "timeUnknown": {
+    "message": "estimating time left…"
+  },
+  "timeLeft": {
+    "message": "time left: $1"
+  },
+  "updating": {
+    "message": "Updating the index…"
+  },
+  "incomplete": {
+    "message": "Index incomplete"
+  },
+  "upToDate": {
+    "message": "Index up to date"
+  },
+  "emails_one": {
+    "message": "$1 email"
+  },
+  "emails_other": {
+    "message": "$1 emails"
+  },
+  "noteIndexing": {
+    "message": "If you can't see a contact or an email, it may not have been indexed yet."
+  },
+  "noteMissing": {
+    "message": "Thunderbird has not downloaded everything yet (emails: $1, folders: $2). The rest will be added when it is available."
+  },
+  "noteUnreadable_one": {
+    "message": "Thunderbird has not prepared a folder yet: open it once and it will be read ($2)."
+  },
+  "noteUnreadable_other": {
+    "message": "Thunderbird has not prepared $1 folders yet: open them once and they will be read ($2)."
+  },
+  "noteFailed_one": {
+    "message": "One folder could not be read because of an error. It will be tried again."
+  },
+  "noteFailed_other": {
+    "message": "$1 folders could not be read because of an error. They will be tried again."
+  },
+  "indexError": {
+    "message": "The index can't be opened: $1"
+  },
+  "underMinute": {
+    "message": "less than a minute"
+  },
+  "aboutMinutes_one": {
+    "message": "about 1 minute"
+  },
+  "aboutMinutes_other": {
+    "message": "about $1 minutes"
+  },
+  "aboutHours_one": {
+    "message": "about 1 hour"
+  },
+  "aboutHours_other": {
+    "message": "about $1 hours"
+  },
+  "hoursAndMinutes": {
+    "message": "$1 and $2 minutes"
+  },
+  "contacts": {
+    "message": "Contacts"
+  },
+  "contactList": {
+    "message": "Contact list"
+  },
+  "contact": {
+    "message": "Contact"
+  },
+  "searchContact": {
+    "message": "Search contacts"
+  },
+  "contacts_one": {
+    "message": "$1 contact"
+  },
+  "contacts_other": {
+    "message": "$1 contacts"
+  },
+  "account": {
+    "message": "Account"
+  },
+  "allAccounts": {
+    "message": "All accounts"
+  },
+  "loading": {
+    "message": "Loading…"
+  },
+  "moreAddresses_one": {
+    "message": "+ $1 more"
+  },
+  "moreAddresses_other": {
+    "message": "+ $1 more"
+  },
+  "received_one": {
+    "message": "$1 received"
+  },
+  "received_other": {
+    "message": "$1 received"
+  },
+  "sent_one": {
+    "message": "$1 sent"
+  },
+  "sent_other": {
+    "message": "$1 sent"
+  },
+  "selectContact": {
+    "message": "Select a contact from the list."
+  },
+  "manage": {
+    "message": "Manage contact"
+  },
+  "resetGroup": {
+    "message": "Go back to automatic grouping"
+  },
+  "noHistory": {
+    "message": "The history of $1 is not available: the email is in a folder that is left out, such as spam or trash, or has not been indexed yet."
+  },
+  "thisContact": {
+    "message": "this contact"
+  },
+  "history": {
+    "message": "Emails exchanged"
+  },
+  "date": {
+    "message": "Date"
+  },
+  "subject": {
+    "message": "Subject"
+  },
+  "address": {
+    "message": "Address"
+  },
+  "newestFirst": {
+    "message": "Newest first. Click to reverse."
+  },
+  "oldestFirst": {
+    "message": "Oldest first. Click to reverse."
+  },
+  "historyHint": {
+    "message": "Click a row to read the email, then use the ↑ and ↓ keys."
+  },
+  "dirSent": {
+    "message": "Sent"
+  },
+  "dirReceived": {
+    "message": "Received"
+  },
+  "noSubject": {
+    "message": "(no subject)"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "add": {
+    "message": "Add"
+  },
+  "together": {
+    "message": "together"
+  },
+  "apart": {
+    "message": "separate contact"
+  },
+  "noAddress": {
+    "message": "No address found."
+  },
+  "manageHelp": {
+    "message": "The selected addresses form one contact. The others become separate contacts. You can change this at any time."
+  },
+  "contactName": {
+    "message": "Contact name"
+  },
+  "automatic": {
+    "message": "Automatic"
+  },
+  "addresses": {
+    "message": "Addresses"
+  },
+  "linkAddress": {
+    "message": "Link another address"
+  },
+  "searchAddress": {
+    "message": "Search by name or address"
+  },
+  "email": {
+    "message": "Email"
+  },
+  "emailText": {
+    "message": "Email text"
+  },
+  "close": {
+    "message": "Close (Esc)"
+  },
+  "closeEmail": {
+    "message": "Close the email"
+  },
+  "notFound": {
+    "message": "The email is no longer where it was: it may just have been moved or deleted. Try again shortly."
+  },
+  "notReadable": {
+    "message": "The email could not be read. If it has not been downloaded yet, check your connection and try again."
+  },
+  "openTab": {
+    "message": "Open in a tab"
+  },
+  "from": {
+    "message": "From"
+  },
+  "to": {
+    "message": "To"
+  },
+  "cc": {
+    "message": "Cc"
+  },
+  "attachments": {
+    "message": "Attachments"
+  },
+  "remoteImages": {
+    "message": "Images on the Internet are not loaded. To see them, open the email in a tab."
+  },
+  "noText": {
+    "message": "This email has no text to show here."
+  }
+}
