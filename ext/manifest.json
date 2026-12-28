@@ -3,7 +3,9 @@
   "name": "Contact Timeline",
   "description": "__MSG_description__",
   "default_locale": "en_US",
-  "version": "0.9.0",
+  "version": "0.9.1",
+  "author": "sabbakix",
+  "homepage_url": "https://github.com/sabbakix/ContactTimeline",
   "browser_specific_settings": {
     "gecko": { "id": "contact-timeline@contact-timeline.local", "strict_min_version": "128.0" }
   },
